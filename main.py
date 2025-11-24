@@ -55,5 +55,34 @@
 #         print(f"Yangi eng katta son: {eng_katta_son}")
 # print(f"Listdagi eng katta son: {eng_katta_son}")
 
-#9
+# #9
+# sonlar = [34, 12, 89, 5, 67, 23, 91, 45]
+#
+#
+# jami = 0
+#
+# maksimum = sonlar[0]
+# minimum = sonlar[0]
+# hisob = 0
+#
+# for son in sonlar:
+#
+#     jami += son
+#
+#     if son > maksimum:
+#         maximum = son
+#
+#     if son < minimum:
+#         minimum = son
+#
+#     hisob = hisob + 1
+#
+# ortacha = jami / hisob if hisob > 0 else 0
+#
+# print(f"Sonlar: {sonlar}")
+# print(f"Yig'indi: {jami}")
+# print(f"Maksimum: {maksimum}")
+# print(f"Minimum: {minimum}")
+# print(f"O'rtacha: {ortacha}")
 
+#10
